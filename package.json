@@ -1,0 +1,22 @@
+{
+  "name": "aula-1--backendd-",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/larissacampanari-hash/aula-1--backendd-.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/larissacampanari-hash/aula-1--backendd-/issues"
+  },
+  "homepage": "https://github.com/larissacampanari-hash/aula-1--backendd-#readme",
+  "dependencies": {
+    "http": "^0.0.1-security"
+  }
+}
